@@ -34,7 +34,7 @@ You can turn on or off elements by clicking on the pen or cross icon respectivel
 
 You can add attributes to the elements. This is useful if you expect certain elements to have specific attributes that you don't want to add at a later stage. Click on the `@` button to add a new attribute.
 
-![Example of adding new attribute](https://raw.githubusercontent.com/raffazizzi/coreBuilder/gh-pages/images/wiki/newattr.png)
+![Example of adding new attribute](https://raw.githubusercontent.com/raffazizzi/coreBuilder/gh-pages/images/wiki/newatt.png)
 
 The shorthand `%filename` is available for adding the filename as part of an attribute value. If you have suggestions for more shorthands, please submit an issue.
 
