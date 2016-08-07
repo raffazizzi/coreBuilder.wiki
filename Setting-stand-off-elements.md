@@ -5,7 +5,7 @@ By default, coreBuilder creates entries using `tei:linkGrp`, `tei:link`, and lis
 The panel allows you to set up to four elements, the ones in bold are required:
 
 * _**Wrapper**_: the element that will contain a full entry;
-* _Grouping element_: an element that can group container elements (see [grouping](#));
+* _Grouping element_: an element that can group container elements (see [grouping](Creating-a-new-stand-off-entry#grouping-elements));
 * _Container_: the element that will wrap and contain pointer elements;
 * _**Pointer element**_: the element that will contain the actual reference to the XML data;
 
