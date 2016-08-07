@@ -1,4 +1,4 @@
-<p aling="center"><img alt="Logo" src="https://raw.githubusercontent.com/raffazizzi/coreBuilder/v2/images/logo.png"/></p>
+![Logo](https://raw.githubusercontent.com/raffazizzi/coreBuilder/v2/images/logo.png)
 
 * [Home](https://github.com/raffazizzi/coreBuilder/wiki)
 * [Using coreBuilder](Using-coreBuilder)
