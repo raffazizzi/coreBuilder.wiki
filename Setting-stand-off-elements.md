@@ -42,7 +42,7 @@ The shorthand `%filename` is available for adding the filename as part of an att
 
 ## Preset elements
 
-You can choose from a list of preset elements. If you would like to see a new preset group of elements, please request it with an issue.
+You can choose from a list of preset elements. If you'd like to see a new preset group of elements, please request it with an issue.
 
 ![Example of element presets](https://raw.githubusercontent.com/raffazizzi/coreBuilder/gh-pages/images/wiki/presets.png)
 
