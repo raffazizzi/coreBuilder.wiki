@@ -9,7 +9,7 @@ The panel allows you to set up to four elements, the ones in bold are required:
 * _Container_: the element that will wrap and contain pointer elements;
 * _**Pointer element**_: the element that will contain the actual reference to the XML data;
 
-![Example of loading a file from the web](https://raw.githubusercontent.com/raffazizzi/coreBuilder/gh-pages/images/wiki/upload_wenb.png)
+![Example of setting elements pane](https://raw.githubusercontent.com/raffazizzi/coreBuilder/gh-pages/images/wiki/settingels.png.png)
 
 You can also determine how new pointers can be added. Currently there are three options:
 
