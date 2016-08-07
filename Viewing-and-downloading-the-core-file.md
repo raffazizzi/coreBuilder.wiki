@@ -4,4 +4,4 @@ Once you're done adding entries, you can click on "View Core" on the sidebar to 
 
 Click on the crosses (x) next to each entry to remove erroneous or unwanted entries.
 
-Click on the "Download" button to obtain the XML file.
+Click on the "Download Core" button to obtain the XML file.
