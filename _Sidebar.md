@@ -4,3 +4,5 @@
 * [Using coreBuilder](Using-coreBuilder)
 * [Adding XML files](Adding-XML-files)
 * [Setting stand-off elements](Setting-stand-off-elements)
+* [Creating a new stand-off entry](Creating-a-new-stand-off-entry)
+* [Viewing and downloading the core file](Viewing-and-downloading-the-core-file)
