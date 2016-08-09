@@ -7,7 +7,7 @@ The panel allows you to set up to four elements, the ones in bold are required:
 * _**Wrapper**_: the element that will contain a full entry;
 * _Grouping element_: an element that can group container elements (see [grouping](Creating-a-new-stand-off-entry#grouping-elements));
 * _Container_: the element that will wrap and contain pointer elements;
-* _**Pointer element**_: the element that will contain the actual reference to the XML data;
+* _**Pointer element**_: the element that will contain the actual reference to the XML data.
 
 ![Example of setting elements pane](https://raw.githubusercontent.com/raffazizzi/coreBuilder/gh-pages/images/wiki/settingels.png)
 
