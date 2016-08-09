@@ -1,4 +1,4 @@
-Once you have [opened one or more XML files](Adding-XML-files) and have [set up your stand-off elements](Setting-stand-off-elements), you can start creating stand-off entries. As you select elements, the entry will appear in the [current entry panel](#).
+Once you have [opened one or more XML files](Adding-XML-files) and have [set up your stand-off elements](Setting-stand-off-elements), you can start creating stand-off entries. As you select elements, the entry will appear in the [current entry panel](#current-entry-panel-overview).
 
 ## Simple entry
 
