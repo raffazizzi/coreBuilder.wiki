@@ -8,7 +8,7 @@ Click on `@xml:id` attributes to add the id to the entry. The reference will be 
 
 ## XPointer entries
 
-Click on the `XPointer` button on the top right of a XML file viewer. This will allow you to create an XPointer expression by selecting text. The XPointer implemented is defined in the [TEI Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/SA.html#SATS). The code that computes the selection is adapted from [@hcayless](https://github.com/hcayless/)'s [tei-xpointer.js](https://github.com/hcayless/tei-xpointer.js).
+Click on the `XPointer` button on the top right of an XML file viewer. This will allow you to create an XPointer expression by selecting text. The XPointer scheme implemented is defined in the [TEI Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/SA.html#SATS). The code that computes the selection is adapted from [@hcayless](https://github.com/hcayless/)'s [tei-xpointer.js](https://github.com/hcayless/tei-xpointer.js).
 
 You can either position the cursor within a text node, or make a selection that spans from a text node to another text node. If the expression can be generated, you'll be prompted to add it to the current entry.
 
@@ -27,19 +27,19 @@ XML files can be recorded as "empty" references in the current entry. This is us
 </app>
 ```
 
-To add a file as an "empty" reference, click the "Add Empty" button on top right corner of the XML file viewer to toggle the reference. Please note that adding an "empty" may not be meaningful in all stand-off setups, in which case the button will do nothing.
+To add a file as an "empty" reference, click the "Add Empty" button on top right corner of the XML file viewer to toggle the reference. Please note that adding an "empty" reference may not be meaningful in all stand-off setups, in which case the button will do nothing.
 
 ## Current entry panel overview
 
 As you select elements and create XPointer expressions, the references will be added to the current entry panel.
 
-You can minimize the panel temporarily to get it our of the way and new references will be added even while it is hidden.
+You can minimize the panel temporarily to get it out of the way and new references will be added even while it is hidden.
 
 You can preview the entry as XML by clicking the XML button.
 
 You can remove references by clicking on the cross (x) buttons. Removing an element will remove all elements contained within. 
 
-Finally, you can cancel the current entry to start over, or add it to the "core" stand-off file by clinking the "Add Entry" button. 
+Finally, you can cancel the current entry to start over, or add it to the "core" stand-off file by clicking the "Add Entry" button. 
 
 ![Example current entry panel](https://raw.githubusercontent.com/raffazizzi/coreBuilder/gh-pages/images/wiki/currententry.png)
 
