@@ -27,7 +27,7 @@ XML files can be recorded as "empty" references in the current entry. This is us
 </app>
 ```
 
-To add a file as an "empty" reference, click the "Add Empty" button on top right corner of the XML file viewer to toggle the reference. Please note that adding an "empty" reference may not be meaningful in all stand-off setups, in which case the button will do nothing.
+To add a file as an "empty" reference, click the "Add Empty" button on the top right corner of the XML file viewer to toggle the reference. Please note that adding an "empty" reference may not be meaningful in all stand-off setups, in which case the button will do nothing.
 
 ## Current entry panel overview
 
@@ -49,6 +49,6 @@ When a grouping element has been set up, chain icons will appear next to either 
 
 To organize these elements in groups, first create a new group using the dropdown menu, then click on the chain icons.
 
-In the example below, the readings from the sources called W1 and Ts1 agree, so they get grouped.
+In the example below, the readings from the sources called "W" and "Ts1" agree, so they get grouped.
 
 ![Example of grouping](https://raw.githubusercontent.com/raffazizzi/coreBuilder/gh-pages/images/wiki/grouping.gif)
